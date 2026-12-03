@@ -26,6 +26,7 @@ Cliente ──► Gateway (:8080) ──► Eureka: ¿dónde está ms-agenda? �
 | `/api/v1/notificaciones/**` | ms-notificaciones | `RUTA_NOTIFICACIONES` |
 | `/api/v1/constancias/**` | ms-constancias | `RUTA_CONSTANCIAS` |
 | `/api/v1/reportes/**` | ms-reportes | `RUTA_REPORTES` |
+| `/api/v1/clima/**` | ms-clima | `RUTA_CLIMA` |
 
 Si un servicio no está registrado en Eureka (o se registró con una dirección interna de su hosting), se le puede
 poner su URL directa con la variable, por ejemplo `RUTA_QR=https://ms-qr-1d90.onrender.com`.

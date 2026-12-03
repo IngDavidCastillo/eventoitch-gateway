@@ -22,7 +22,7 @@ class RutasTest {
         List<Route> lista = rutas.getRoutes().collectList().block();
         assertThat(lista).extracting(Route::getId).containsExactly("usuarios", "auth", "reservas", "eventos",
                 "categorias", "espacios", "inscripciones", "asistencias", "qr", "notificaciones", "constancias",
-                "reportes");
+                "reportes", "clima");
         assertThat(lista).filteredOn(r -> r.getId().equals("reservas")).first()
                 .satisfies(r -> assertThat(r.getUri().toString()).isEqualTo("lb://ms-agenda"));
     }
